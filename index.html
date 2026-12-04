@@ -106,6 +106,8 @@ th,td{border:1px solid #d1d5db;padding:6px;text-align:left;vertical-align:top}th
 .lang button{background:transparent;color:#fff;padding:7px 14px;border-radius:999px;font-weight:700;font-size:13px;border:0}
 .lang button.on{background:#fff;color:#2a3f94}
 .pt{font-size:16px}
+.fum{position:fixed;inset:0;background:#0008;z-index:5000;overflow:auto;display:none}
+.fup{background:#fff;border-radius:22px;padding:16px;margin:14px auto;max-width:560px;width:calc(100% - 20px)}
 .lnk{color:#2a5ab0;font-weight:700;text-decoration:underline}
 .call{display:inline-flex;align-items:center;gap:4px;padding:6px 12px;border-radius:999px;background:#e8f6ee;color:#1f7a45;font-weight:700;font-size:13px;text-decoration:none;border:1px solid #bfe3cd}
 .acts{display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
@@ -210,6 +212,27 @@ const EN={
 "সম্পাদনা":"Edit","কোনো স্টাফ নেই":"No staff","স্টাফ মুছবেন? (তার মুভমেন্ট থাকবে)":"Delete staff? (their movements will remain)","আপনার এক্সেসে কোনো স্টাফ নেই":"No staff in your access",
 "কোনো স্টাফ যোগ করা হয়নি":"No staff added yet","স্টাফ, একাউন্ট ও সেটিংস":"Staff, Accounts & Settings","স্টাফ তালিকা, লগইন একাউন্ট ও ব্যাকআপ":"Staff list, login accounts & backup",
 "সেভ হয়নি":"Not saved","মোছা যায়নি":"Could not delete",
+"ইনপুট ছাড়া বেনিফিশিয়ারি":"Beneficiaries without inputs","এই গ্রুপে ইনপুট ছাড়া কোনো বেনিফিশিয়ারি নেই":"No beneficiary without inputs in this group",
+"পশুপালন সংক্রান্ত তথ্য":"Livestock information","কৃষি ফসল সংক্রান্ত তথ্য":"Crop information","পশুর ধরন":"Animal type",
+"মোট সংখ্যা (বর্তমানে)":"Total number (currently)","পুরুষ পশু সংখ্যা":"Number of male animals","স্ত্রী পশু সংখ্যা":"Number of female animals","বাচ্চার সংখ্যা":"Number of young",
+"টিকা প্রদান হয়েছে কি না":"Vaccination given?","টিকার নাম (কোন টিকা দেওয়া হয়েছে)":"Vaccine name (which vaccine was given)","কৃমিনাশক দেওয়া হয়েছে কি না":"Dewormer given?",
+"কত দিন আগে দেওয়া হয়েছে":"How many days ago","চিকিৎসা: কোনো রোগ হয়েছে কি না":"Treatment: any disease?","রোগের নাম":"Disease name","রোগের বিবরণ":"Disease description",
+"দুধ উৎপাদন (প্রতিদিন কত লিটার)":"Milk production (liters per day)","হ্যাঁ":"Yes","না":"No","নতুন যোগ করুন":"Add new","নতুন নাম":"New name",
+"ফসলের নাম":"Crop name","মৌসুম":"Season","জমির পরিমাণ":"Land area","একক":"Unit","শতাংশ":"Decimal","বিঘা":"Bigha","জমির মালিকানা":"Land ownership","নিজস্ব":"Own","লিজ":"Lease",
+"বীজের জাত (কোন জাতের বীজ)":"Seed variety","বীজের পরিমাণ (কেজি)":"Seed quantity (kg)","বীজের উৎস":"Seed source","ক্রয়":"Purchased","বপনের তারিখ":"Sowing date",
+"রোপণের তারিখ (প্রযোজ্য ক্ষেত্রে)":"Transplanting date (if applicable)","সার ব্যবহার (কোন সার কতটুকু)":"Fertilizer used (which one and how much)","সারের নাম":"Fertilizer name",
+"পরিমাণ (যেমন ২০ কেজি)":"Quantity (e.g. 20 kg)","সার যোগ করুন":"Add fertilizer","কীটনাশক কী ব্যবহার করেছেন":"Pesticide used","সেচ (কয়বার সেচ দিয়েছেন)":"Irrigation (how many times)",
+"ফসলের অবস্থা":"Crop condition","ভালো":"Good","মাঝারি":"Medium","খারাপ":"Poor","ফসলের রোগ (রোগের নাম)":"Crop disease (name)","পোকামাকড় আক্রমণের বিবরণ":"Insect attack description",
+"বন্ধ":"Close","পশুর ধরন সিলেক্ট করুন":"Select an animal type","ফসলের নাম সিলেক্ট করুন":"Select a crop name",
+"বেনিফিশিয়ারি, ইনপুট ও ফলোআপ":"Beneficiaries, Inputs & Follow-up","বেনিফিশিয়ারি, ইনপুট সাপোর্ট ও ফলোআপ তথ্য":"Beneficiaries, input support & follow-up data",
+"ফলোআপের তালিকা":"Follow-up Lists","পশুর ধরন, ফসল, মৌসুম ও সারের তালিকা":"Lists of animal types, crops, seasons and fertilizers","ফসল":"Crops","ডিফল্ট তালিকা চালু করুন":"Enable default list",
+"ফলোআপ তথ্য":"Follow-up data","তথ্যের ধরন":"Data type","পশুপালন":"Livestock",
+"বেনিফিশিয়ারি তালিকা (CSV)":"Beneficiary list (CSV)","পশুপালন (CSV)":"Livestock (CSV)","ফসল (CSV)":"Crops (CSV)",
+"মোট সংখ্যা":"Total","পুরুষ":"Male","স্ত্রী":"Female","বাচ্চা":"Young","টিকা":"Vaccine","টিকার নাম":"Vaccine name","কৃমিনাশক":"Dewormer","কত দিন আগে":"Days ago","রোগ হয়েছে":"Sick",
+"দুধ (লিটার/দিন)":"Milk (L/day)","মালিকানা":"Ownership","বীজের জাত":"Seed variety","বীজ (কেজি)":"Seed (kg)","রোপণের তারিখ":"Transplant date","সার":"Fertilizer","কীটনাশক":"Pesticide",
+"সেচ (বার)":"Irrigation (times)","ফসলের রোগ":"Crop disease","পোকামাকড়ের বিবরণ":"Insect description","ফলোআপ সংখ্যা":"Follow-ups",
+"গরু":"Cow","ছাগল":"Goat","ভেড়া":"Sheep","মহিষ":"Buffalo","ধান":"Rice","পাট":"Jute","বাদাম":"Groundnut","গম":"Wheat","ভুট্টা":"Maize","রবি":"Rabi","খরিফ-১":"Kharif-1","খরিফ-২":"Kharif-2",
+"ইউরিয়া":"Urea","টিএসপি":"TSP","এমওপি":"MOP","ডিএপি":"DAP","জিপসাম":"Gypsum","জৈব সার":"Organic fertilizer",
 "কল":"Call","অ্যাকটিভিটি":"Activities","অ্যাকটিভিটি সম্পাদনা":"Edit Activity","অ্যাকটিভিটি যোগ করুন":"Add Activity","বিশেষ সুবিধা":"Special feature","সাধারণ কাজ":"General activity",
 "বেনিফিশিয়ারি ভিজিট (বেনিফিশিয়ারি বাছাই)":"Beneficiary visit (select beneficiaries)","ফলোআপ (ইনপুট পাওয়া বেনিফিশিয়ারি বাছাই)":"Follow-up (select beneficiaries who got inputs)","SED হাব ভিজিট (হাব বাছাই)":"SED hub visit (select hub)",
 "এটা বিশেষ অ্যাকটিভিটি। মুছলে ঐ সুবিধা বন্ধ হবে। মুছবেন?":"This is a special activity. Deleting it will turn off that feature. Delete?","ডিফল্ট অ্যাকটিভিটি চালু করুন":"Enable default activities",
@@ -248,21 +271,24 @@ function trTree(r){
   while(n=w.nextNode()){if(!/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))L.push(n)}
   L.forEach(trTxt);
 }
+const DEFAULT_LISTS={animals:["গরু","ছাগল","ভেড়া","মহিষ"],crops:["ধান","পাট","বাদাম","গম","ভুট্টা"],seasons:["রবি","খরিফ-১","খরিফ-২"],ferts:["ইউরিয়া","টিএসপি","এমওপি","ডিএপি","জিপসাম","জৈব সার"]};
+const listOf=k=>D[k]&&D[k].length?D[k]:DEFAULT_LISTS[k];
 const DEFAULT_ACTS=[["ট্রেনিং",""],["মিটিং",""],["লেসন লার্নিং",""],["বেনিফিশিয়ারি ভিজিট","ben"],["ফলোআপ","follow"],["SED হাব ভিজিট","hub"]];
 const actNames=()=>D.acts&&D.acts.length?D.acts:DEFAULT_ACTS.map(x=>x[0]);
 const kindOf=n=>{if(D.acts&&D.acts.length)return D.actKind[n]||"";const d=DEFAULT_ACTS.find(x=>x[0]===n);return d?d[1]:""};
 const hasKind=(a,k)=>toArr(a).some(n=>kindOf(n)===k);
 const KEY="staffMonitorV1";
-let D={accounts:[],people:[],masters:[],acts:[],actKind:{},groups:[],haps:[],chars:[],moves:[],projects:["নারিস","কাদরি"],areas:["চিলমারী","গাইবান্দা"],bens:[],inputs:[],inputTypes:["বীজ","সার","ভার্মি কম্পোস্ট"],groupChar:{},hapChar:{}};
+let D={accounts:[],people:[],masters:[],acts:[],actKind:{},animals:[],crops:[],seasons:[],ferts:[],followups:[],groups:[],haps:[],chars:[],moves:[],projects:["নারিস","কাদরি"],areas:["চিলমারী","গাইবান্দা"],bens:[],inputs:[],inputTypes:["বীজ","সার","ভার্মি কম্পোস্ট"],groupChar:{},hapChar:{}};
 if(!useFB){try{const s=localStorage.getItem(KEY);if(s)D=Object.assign(D,JSON.parse(s))}catch(e){}}
 const saveCfg=()=>db.collection("app").doc("config").set({inputTypes:D.inputTypes,projects:D.projects,areas:D.areas}).catch(e=>alert("সেভ হয়নি: "+(e.code||e.message)));
-const TYPE={chars:"char",groups:"group",haps:"hap"};
+const TYPE={chars:"char",groups:"group",haps:"hap",animals:"animal",crops:"crop",seasons:"season",ferts:"fert"};
 function rebuildMasters(){
   const ms=[...D.masters].sort((a,b)=>(a.createdAt||0)-(b.createdAt||0)||String(a.id).localeCompare(String(b.id)));
   D.chars=ms.filter(m=>m.type==="char").map(m=>m.name);
   D.groups=ms.filter(m=>m.type==="group").map(m=>m.name);
   D.haps=ms.filter(m=>m.type==="hap").map(m=>m.name);
   D.groupChar={};D.hapChar={};
+  ["animals","crops","seasons","ferts"].forEach(k=>{D[k]=ms.filter(m=>m.type===TYPE[k]).map(m=>m.name)});
   const am=ms.filter(m=>m.type==="act");D.acts=am.map(m=>m.name);D.actKind={};am.forEach(m=>{D.actKind[m.name]=m.kind||""});
   ms.forEach(m=>{if(m.type==="group"&&m.char)D.groupChar[m.name]=m.char;if(m.type==="hap"&&m.char)D.hapChar[m.name]=m.char});
 }
@@ -274,10 +300,11 @@ function legacyToMasters(o){
   return out;
 }
 const save=()=>{if(useFB){saveCfg();return}try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){alert("ডাটা সেভ করা যায়নি")}};
-const COL={masters:"masters",moves:"moves_v2",bens:"bens_v2",inputs:"inputs_v2",people:"people",accounts:"accounts"};
+const COL={followups:"followups_v2",masters:"masters",moves:"moves_v2",bens:"bens_v2",inputs:"inputs_v2",people:"people",accounts:"accounts"};
 const fsSave=(c,o)=>{if(useFB)return db.collection(COL[c]).doc(o.id).set(o).catch(e=>alert("সেভ হয়নি: "+(e.code||e.message)));save()};
 const fsDel=(c,id)=>{if(useFB)return db.collection(COL[c]).doc(id).delete().catch(e=>alert("মোছা যায়নি: "+(e.code||e.message)));save()};
 const saveMove=m=>fsSave("moves",m),delMoveDb=id=>fsDel("moves",id),saveBen=b=>fsSave("bens",b),delBenDb=id=>fsDel("bens",id),saveInp=i=>fsSave("inputs",i),delInpDb=id=>fsDel("inputs",id);
+const saveFu=r=>fsSave("followups",r),delFuDb=id=>fsDel("followups",id);
 const savePerson=x=>fsSave("people",x),delPersonDb=id=>fsDel("people",id),saveAccount=x=>fsSave("accounts",x),delAccountDb=id=>fsDel("accounts",id);
 function refresh(){
   if(!me)return;
@@ -418,25 +445,27 @@ const okBen=b=>{const l=allow("chars");return !l||(!!benChar(b)&&l.includes(benC
 const roleTxt=r=>r==="sub"?"সাব এডমিন":"ইউজার";
 const stNames=ids=>toArr(ids).map(id=>(D.people.find(p=>p.id===id)||{}).name).filter(Boolean).join(", ");
 const accTxt=a=>{a=a||{};const p=[["স্টাফ","staff"],["এরিয়া","areas"],["প্রজেক্ট","projects"],["স্থান","chars"]].filter(([l,k])=>a[k]&&a[k].length).map(([l,k])=>tr(l)+": "+(k==="staff"?stNames(a[k]):a[k].map(tr).join(", ")));return p.join(" · ")||tr("সব এক্সেস")};
-const TL={move:["➕","মুভমেন্ট"],report:["📊","রিপোর্ট"],ben:["🧑‍🌾","বেনিফিশিয়ারি"],inp:["🌱","ইনপুট সাপোর্ট"],areas:["🗺","এরিয়া"],projects:["📁","প্রজেক্ট"],groups:["👥","গ্রুপ"],haps:["📍","SED হাব"],chars:["🏝","স্থান"],accounts:["👤","একাউন্ট"],people:["👷","স্টাফ"],acts:["📝","অ্যাকটিভিটি"],set:["⚙️","সেটিংস"],plan:["➕","নতুন পরিকল্পনা"],my:["📋","আমার কাজ"]};
+const TL={move:["➕","মুভমেন্ট"],report:["📊","রিপোর্ট"],ben:["🧑‍🌾","বেনিফিশিয়ারি"],inp:["🌱","ইনপুট সাপোর্ট"],areas:["🗺","এরিয়া"],projects:["📁","প্রজেক্ট"],groups:["👥","গ্রুপ"],haps:["📍","SED হাব"],chars:["🏝","স্থান"],accounts:["👤","একাউন্ট"],people:["👷","স্টাফ"],acts:["📝","অ্যাকটিভিটি"],fu:["📈","ফলোআপ"],animals:["🐄","পশুর ধরন"],crops:["🌾","ফসল"],seasons:["🗓","মৌসুম"],ferts:["🧪","সার"],set:["⚙️","সেটিংস"],plan:["➕","নতুন পরিকল্পনা"],my:["📋","আমার কাজ"]};
 const MENU=()=>me.role==="admin"?[
  {t:"মুভমেন্ট ও রিপোর্ট",s:"পরিকল্পনা, বাস্তবায়ন ও রিপোর্ট",c:"indigo",i:"🚶",k:["move","report"]},
- {t:"বেনিফিশিয়ারি ও ইনপুট",s:"বেনিফিশিয়ারি তালিকা ও ইনপুট সাপোর্ট",c:"teal",i:"🌱",k:["ben","inp"]},
+ {t:"বেনিফিশিয়ারি, ইনপুট ও ফলোআপ",s:"বেনিফিশিয়ারি, ইনপুট সাপোর্ট ও ফলোআপ তথ্য",c:"teal",i:"🌱",k:["ben","inp","fu"]},
  {t:"এরিয়া, প্রজেক্ট ও অ্যাকটিভিটি",s:"কাজের এলাকা, প্রজেক্ট ও অ্যাকটিভিটি",c:"orange",i:"🗺",k:["areas","projects","acts"]},
  {t:"স্থান, গ্রুপ ও SED হাব",s:"স্থান, গ্রুপ ও হাবের তালিকা",c:"blue",i:"🏝",k:["chars","groups","haps"]},
+ {t:"ফলোআপের তালিকা",s:"পশুর ধরন, ফসল, মৌসুম ও সারের তালিকা",c:"orange",i:"🐄",k:["animals","crops","seasons","ferts"]},
  {t:"স্টাফ, একাউন্ট ও সেটিংস",s:"স্টাফ তালিকা, লগইন একাউন্ট ও ব্যাকআপ",c:"green",i:"👷",k:["people","accounts","set"]}
 ]:me.role==="sub"?[
  {t:"মুভমেন্ট ও রিপোর্ট",s:"পরিকল্পনা, বাস্তবায়ন ও রিপোর্ট",c:"indigo",i:"🚶",k:["move","my","report"]},
- {t:"বেনিফিশিয়ারি ও ইনপুট",s:"বেনিফিশিয়ারি তালিকা ও ইনপুট সাপোর্ট",c:"teal",i:"🌱",k:["ben","inp"]},
+ {t:"বেনিফিশিয়ারি, ইনপুট ও ফলোআপ",s:"বেনিফিশিয়ারি, ইনপুট সাপোর্ট ও ফলোআপ তথ্য",c:"teal",i:"🌱",k:["ben","inp","fu"]},
  {t:"স্থান, গ্রুপ, হাব ও অ্যাকটিভিটি",s:"স্থান, গ্রুপ, হাব ও অ্যাকটিভিটির তালিকা",c:"blue",i:"🏝",k:["chars","groups","haps","acts"]},
+ {t:"ফলোআপের তালিকা",s:"পশুর ধরন, ফসল, মৌসুম ও সারের তালিকা",c:"orange",i:"🐄",k:["animals","crops","seasons","ferts"]},
  {t:"স্টাফ ও একাউন্ট",s:"স্টাফ তালিকা ও ইউজার একাউন্ট",c:"green",i:"👷",k:["people","accounts"]}
 ]:[
  {t:"আমার মুভমেন্ট",s:"পরিকল্পনা, বাস্তবায়ন ও রিপোর্ট",c:"indigo",i:"🚶",k:["plan","my","report"]},
- {t:"বেনিফিশিয়ারি ও ইনপুট",s:"বেনিফিশিয়ারি ও ইনপুট সাপোর্ট",c:"teal",i:"🌱",k:["ben","inp"]},
+ {t:"বেনিফিশিয়ারি, ইনপুট ও ফলোআপ",s:"বেনিফিশিয়ারি, ইনপুট সাপোর্ট ও ফলোআপ তথ্য",c:"teal",i:"🌱",k:["ben","inp","fu"]},
  {t:"স্থান ও গ্রুপ",s:"স্থান ও গ্রুপের নাম যোগ",c:"blue",i:"🏝",k:["chars","groups"]}
 ];
 const ring=()=>`<div class="ring">${[0,1,2,3,4,5,6,7].map(i=>`<span style="--i:${i}">F</span>`).join("")}</div>`;
-const go=k=>{tab=k;EDITING=null;EDITP=null;EDITA=null;render()};
+const go=k=>{tab=k;EDITING=null;EDITP=null;EDITA=null;FU={};render()};
 const LO='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>';
 const logout=()=>{EDITING=null;EDITP=null;EDITA=null;if(useFB){auth.signOut()}else{me=null;tab="";render()}};
 const ascii=t=>String(t||"").replace(/[০-৯]/g,d=>"০১২৩৪৫৬৭৮৯".indexOf(d));
@@ -471,7 +500,8 @@ function staffView(){
   else if(tab==="accounts")accountsAdm();
   else if(tab==="people")peopleAdm();
   else if(tab==="acts")actsAdm();
-  else if(tab==="chars"||tab==="groups"||tab==="haps")listAdm(tab);
+  else if(tab==="fu")fuView();
+  else if(tab==="chars"||tab==="groups"||tab==="haps"||tab==="animals"||tab==="crops"||tab==="seasons"||tab==="ferts")listAdm(tab);
   else myList();
 }
 function planForm(){
@@ -498,17 +528,18 @@ function addPlan(){
   const as=pick("ar");if(!as.length)return alert("কমপক্ষে একটি এরিয়া সিলেক্ট করুন");
   const ap=[];for(const i of as){const pj=pick("pj_"+i);if(!pj.length)return alert(tr(D.areas[i])+" "+tr("এর প্রজেক্ট সিলেক্ট করুন"));ap.push({a:D.areas[i],p:pj})}
   const cs=pick("pc");if(!cs.length)return alert("কমপক্ষে একটি স্থান সিলেক্ট করুন");
-  const out=[];
+  const out=[],fuDocs=[];
   for(const c of cs){
     const cn=c==="x"?"":D.chars[c],gs=pick("g_"+c);
     if(!gs.length)return alert(tr(cn||"স্থান ছাড়া")+" "+tr("এর জন্য গ্রুপ সিলেক্ট করুন"));
     for(const gi of gs){
       const k=c+"_"+gi,a=pick("a_"+k);
       if(!a.length)return alert(tr(cn||"স্থান ছাড়া")+" / "+tr(gi==="x"?"গ্রুপ ছাড়া":D.groups[gi])+" "+tr("এর কাজের ধরন সিলেক্ট করুন"));
-      out.push({id:uid(),staffId:$("ps").value,by:me.uid,date:$("pd").value,ap:ap,act:a,group:gi==="x"?[]:[D.groups[gi]],hap:hasKind(a,"hub")?pick("h_"+k):[],bens:hasKind(a,"ben")?pick("b_"+k):[],fol:hasKind(a,"follow")?pick("f_"+k):[],char:cn?[cn]:[],plan:$("pn").value,status:"পরিকল্পিত",note:""});
+      const rec={id:uid(),staffId:$("ps").value,by:me.uid,date:$("pd").value,ap:ap,act:a,group:gi==="x"?[]:[D.groups[gi]],hap:hasKind(a,"hub")?pick("h_"+k):[],bens:hasKind(a,"ben")?pick("b_"+k):[],fol:hasKind(a,"follow")?fuIds(pick("fm_"+k),pick("f_"+k),pick("fn_"+k)):[],char:cn?[cn]:[],plan:$("pn").value,status:"পরিকল্পিত",note:""};out.push(rec);
+      if(hasKind(a,"follow"))fuIds(pick("fm_"+k),pick("f_"+k),pick("fn_"+k)).forEach(bid=>(FU[k+"|"+bid]||[]).forEach(e=>fuDocs.push(Object.assign({id:uid(),moveId:rec.id,benId:bid,staffId:rec.staffId,date:rec.date,by:me.uid,createdAt:Date.now(),place:cn,group:gi==="x"?"":D.groups[gi],ap:rec.ap},e))));
     }
   }
-  D.moves.push(...out);out.forEach(saveMove);tab=isMgr()?"report":"my";render();alert("মুভমেন্ট সেভ হয়েছে");
+  D.moves.push(...out);out.forEach(saveMove);fuDocs.forEach(r=>{D.followups.push(r);saveFu(r)});FU={};tab=isMgr()?"report":"my";render();alert("মুভমেন্ট সেভ হয়েছে");
 }
 const chk2=(n,arr,on,oc)=>arr.length?`<div class="ck">${arr.map(x=>`<label><input type="checkbox" name="${n}" value="${esc(x)}" ${on.includes(x)?"checked":""} ${oc||""}>${esc(x)}</label>`).join("")}</div>`:'<span class="muted">এডমিন এখনো যোগ করেনি</span>';
 let GS={},GG={};
@@ -519,17 +550,21 @@ function groupsFor(c){
 function hapsFor(c){return D.haps.filter(h=>{const m=D.hapChar[h];return c==="x"?!m:(!m||m===D.chars[c])})}
 function rebuild(){
   document.querySelectorAll("#gb .cblk").forEach(b=>{GG[b.dataset.c]=pick("g_"+b.dataset.c)});
-  document.querySelectorAll("#gb .sblk").forEach(b=>{const k=b.dataset.k;GS[k]={a:pick("a_"+k),h:pick("h_"+k),b:pick("b_"+k),f:pick("f_"+k)}});
+  document.querySelectorAll("#gb .sblk").forEach(b=>{const k=b.dataset.k;GS[k]={a:pick("a_"+k),h:pick("h_"+k),b:pick("b_"+k),f:pick("f_"+k),fn:pick("fn_"+k),fm:pick("fm_"+k)}});
   $("gb").innerHTML=pick("pc").map(c=>{
     const cn=c==="x"?"স্থান ছাড়া":D.chars[c],sel=GG[c]||[];
     return `<div class="cblk card" data-c="${c}" style="background:#f6faf5;margin-top:10px"><b>🏝 ${esc(cn)}</b>
     <label>গ্রুপ সিলেক্ট করুন (একাধিক)</label><div class="ck">${groupsFor(c).map(([gi,gn])=>`<label><input type="checkbox" name="g_${c}" value="${gi}" ${sel.includes(String(gi))?"checked":""} onchange="rebuild()">${esc(gn)}</label>`).join("")}</div>
-    ${sel.map(gi=>{const k=c+"_"+gi,g=GS[k]||{a:[],h:[],b:[],f:[]},gn=gi==="x"?"গ্রুপ ছাড়া":D.groups[gi];
+    ${sel.map(gi=>{const k=c+"_"+gi,g=GS[k]||{a:[],h:[],b:[],f:[],fn:[],fm:[]},gn=gi==="x"?"গ্রুপ ছাড়া":D.groups[gi];
       return `<div class="sblk" data-k="${k}" style="background:#fff;border:1px solid #d8e4d5;border-radius:8px;padding:8px;margin-top:8px"><b>🔹 ${esc(gn)}</b>
       <label>কাজের ধরন</label>${chk2("a_"+k,actNames(),g.a,`onchange="hubToggle('${k}')"`)}
       <div id="hb_${k}" style="display:${hasKind(g.a,"hub")?"block":"none"}"><label>SED হাব</label>${chk2("h_"+k,hapsFor(c),g.h)}</div>
       <div id="bb_${k}" style="display:${hasKind(g.a,"ben")?"block":"none"}"><label>বেনিফিশিয়ারি (ভিজিট)</label>${chkId("b_"+k,benFor(c,gi).map(b=>[b.id,b.name]),g.b,"এই গ্রুপে কোনো বেনিফিশিয়ারি যোগ করা হয়নি")}</div>
-      <div id="fb_${k}" style="display:${hasKind(g.a,"follow")?"block":"none"}"><label>ফলোআপ (ইনপুট সাপোর্ট পাওয়া বেনিফিশিয়ারি)</label>${chkId("f_"+k,benFor(c,gi).filter(b=>D.inputs.some(i=>i.benId===b.id)).map(b=>[b.id,b.name+" — "+[...new Set(D.inputs.filter(i=>i.benId===b.id).map(i=>tr(i.type)))].join(", ")]),g.f,"এই গ্রুপে কেউ ইনপুট সাপোর্ট পায়নি")}</div></div>`}).join("")}</div>`}).join("");
+      <div id="fb_${k}" style="display:${hasKind(g.a,"follow")?"block":"none"}"><label>ফলোআপ</label>
+        <div class="ck"><label><input type="checkbox" name="fm_${k}" value="in" ${g.fm.includes("in")?"checked":""} onchange="fuMode('${k}')">ফলোআপ (ইনপুট পাওয়া বেনিফিশিয়ারি বাছাই)</label><label><input type="checkbox" name="fm_${k}" value="no" ${g.fm.includes("no")?"checked":""} onchange="fuMode('${k}')">ইনপুট ছাড়া বেনিফিশিয়ারি</label></div>
+        <div id="fl_${k}_in" style="display:${g.fm.includes("in")?"block":"none"}">${chkId("f_"+k,benFor(c,gi).filter(b=>D.inputs.some(i=>i.benId===b.id)).map(b=>[b.id,b.name+" — "+[...new Set(D.inputs.filter(i=>i.benId===b.id).map(i=>tr(i.type)))].join(", ")]),g.f,"এই গ্রুপে কেউ ইনপুট সাপোর্ট পায়নি",`onchange="fuPanel('${k}')"`)}</div>
+        <div id="fl_${k}_no" style="display:${g.fm.includes("no")?"block":"none"}">${chkId("fn_"+k,benFor(c,gi).filter(b=>!D.inputs.some(i=>i.benId===b.id)).map(b=>[b.id,b.name]),g.fn,"এই গ্রুপে ইনপুট ছাড়া কোনো বেনিফিশিয়ারি নেই",`onchange="fuPanel('${k}')"`)}</div>
+        <div id="fd_${k}">${fuPanelHtml(k,fuIds(g.fm,g.f,g.fn))}</div></div></div></div>`}).join("")}</div>`}).join("");
 }
 function hubToggle(k){const a=pick("a_"+k),t=(id,on)=>{$(id+k).style.display=on?"block":"none"};t("hb_",hasKind(a,"hub"));t("bb_",hasKind(a,"ben"));t("fb_",hasKind(a,"follow"))}
 function myList(){
@@ -552,21 +587,22 @@ function delMove(id){if(confirm("মুছে ফেলবেন?")){D.moves=D.m
 function adminView(){
   if(tab==="home")return homeView();
   shell();
-  if(tab==="move")planForm();else if(tab==="ben")benView();else if(tab==="inp")inpView();else if(tab==="report")report();else if(tab==="accounts")accountsAdm();else if(tab==="people")peopleAdm();else if(tab==="acts")actsAdm();else if(tab==="set")settings();else listAdm(tab);
+  if(tab==="move")planForm();else if(tab==="ben")benView();else if(tab==="inp")inpView();else if(tab==="report")report();else if(tab==="accounts")accountsAdm();else if(tab==="people")peopleAdm();else if(tab==="acts")actsAdm();else if(tab==="fu")fuView();else if(tab==="set")settings();else listAdm(tab);
 }
 const MP=k=>k==="groups"?D.groupChar:k==="haps"?D.hapChar:null;
 const addName=k=>LANG==="en"?"Add "+tr(LT[k])+" name":LT[k]+"-এর নাম যোগ করুন";
-const LT={areas:"এরিয়া",projects:"প্রজেক্ট",groups:"গ্রুপ",haps:"SED হাব",chars:"স্থান"};
+const LT={animals:"পশুর ধরন",crops:"ফসল",seasons:"মৌসুম",ferts:"সার",areas:"এরিয়া",projects:"প্রজেক্ট",groups:"গ্রুপ",haps:"SED হাব",chars:"স্থান"};
 const canDel=()=>me.role==="admin"||me.role==="sub";
 function visList(k){
   if(k==="chars")return optsAllowed("chars",D.chars);
   const mp=MP(k),l=allow("chars");
+  if(!mp)return D[k];
   return D[k].filter(n=>{const c=mp[n];return !l||!c||l.includes(c)});
 }
 function listAdm(k){
   const typed=!!TYPE[k],arr=typed?visList(k):D[k];
   $("c").innerHTML=`<div class="card"><h3>${addName(k)}</h3><div class="row"><input id="nv" placeholder="নাম লিখুন">${MP(k)?`<select id="gc">${opts(optsAllowed("chars",D.chars),"","-- কোন স্থানের --")}</select>`:""}<button style="flex:0" onclick="addItem('${k}')">যোগ</button></div></div>
-  <div class="card">${arr.length?arr.map((x,i)=>`<div class="item"><span>${esc(x)}${MP(k)?` <span class="muted">(${tr("স্থান")}: ${esc(tr(MP(k)[x]||"নির্ধারিত নেই"))})</span>`:""}</span>${(!typed||canDel())?`<button class="sm red" onclick="delItem('${k}',${i})">মুছুন</button>`:""}</div>`).join(""):'<span class="muted">কিছু যোগ করা হয়নি</span>'}</div>`;
+  <div class="card">${arr.length?arr.map((x,i)=>`<div class="item"><span>${esc(x)}${MP(k)?` <span class="muted">(${tr("স্থান")}: ${esc(tr(MP(k)[x]||"নির্ধারিত নেই"))})</span>`:""}</span>${(!typed||canDel())?`<button class="sm red" onclick="delItem('${k}',${i})">মুছুন</button>`:""}</div>`).join(""):`<span class="muted">কিছু যোগ করা হয়নি</span>${DEFAULT_LISTS[k]?`<br><br><button onclick="seedKey('${k}');render()">ডিফল্ট তালিকা চালু করুন</button>`:""}`}</div>`;
 }
 function addItem(k){
   const v=$("nv").value.trim();if(!v)return;
@@ -677,6 +713,128 @@ function delPerson(id){
   if(me.role!=="admin"&&x.createdBy!==me.uid)return;
   if(confirm("স্টাফ মুছবেন? (তার মুভমেন্ট থাকবে)")){D.people=D.people.filter(y=>y.id!==id);delPersonDb(id);render()}
 }
+
+let FU={},FUCTX=null,FF={};
+const fuIds=(fm,f,fn)=>[...new Set([...(fm.includes("in")?f:[]),...(fm.includes("no")?fn:[])])];
+const fuChip=e=>e.kind==="livestock"?tr(e.animal)+" · "+(e.total||"-"):tr(e.crop)+(e.season?" ("+tr(e.season)+")":"");
+function fuPanelHtml(k,ids){
+  return ids.map(id=>{const b=D.bens.find(x=>x.id===id)||{name:"?"},es=FU[k+"|"+id]||[];
+    return `<div class="card" style="margin:8px 0;background:#fbfcfe"><b>${esc(b.name)}</b>
+    <div class="row" style="margin-top:6px"><button class="sm sec" onclick="fuOpen('${k}','${id}','livestock')">🐄 ${tr("পশুপালন সংক্রান্ত তথ্য")}</button><button class="sm sec" onclick="fuOpen('${k}','${id}','crop')">🌾 ${tr("কৃষি ফসল সংক্রান্ত তথ্য")}</button></div>
+    ${es.map((e,i)=>`<span class="badge d" style="display:inline-block;margin:6px 4px 0 0">${esc(fuChip(e))} <a onclick="fuDel('${k}','${id}',${i})" style="cursor:pointer">✕</a></span>`).join("")}</div>`}).join("");
+}
+function fuPanel(k){const el=$("fd_"+k);if(!el)return;el.innerHTML=fuPanelHtml(k,fuIds(pick("fm_"+k),pick("f_"+k),pick("fn_"+k)))}
+function fuMode(k){const m=pick("fm_"+k);$("fl_"+k+"_in").style.display=m.includes("in")?"block":"none";$("fl_"+k+"_no").style.display=m.includes("no")?"block":"none";fuPanel(k)}
+function fuDel(k,id,i){(FU[k+"|"+id]||[]).splice(i,1);fuPanel(k)}
+const fuTog=(id,on)=>{const e=$(id);if(e)e.style.display=on?"block":"none"};
+const selAdd=(id,list)=>`<select id="${id}" onchange="fuTog('${id}_n',this.value==='__new')"><option value="">-- সিলেক্ট --</option>${list.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("")}<option value="__new">➕ নতুন যোগ করুন</option></select><input id="${id}_n" placeholder="নতুন নাম" style="display:none;margin-top:6px">`;
+const ynSel=(id,tg)=>`<select id="${id}"${tg?` onchange="fuTog('${tg}',this.value==='y')"`:""}><option value="">-- সিলেক্ট --</option><option value="y">হ্যাঁ</option><option value="n">না</option></select>`;
+const optList=(arr)=>`<option value="">-- সিলেক্ট --</option>`+arr.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("");
+const numIn=(id,l)=>`<div><label>${l}</label><input id="${id}" type="number" min="0" step="any" inputmode="decimal"></div>`;
+function livestockForm(){return `<label>পশুর ধরন</label>${selAdd("fu_animal",listOf("animals"))}
+  <div class="row">${numIn("fu_total","মোট সংখ্যা (বর্তমানে)")}${numIn("fu_male","পুরুষ পশু সংখ্যা")}${numIn("fu_female","স্ত্রী পশু সংখ্যা")}${numIn("fu_young","বাচ্চার সংখ্যা")}</div>
+  <label>টিকা প্রদান হয়েছে কি না</label>${ynSel("fu_vac","fu_vacb")}
+  <div id="fu_vacb" style="display:none"><label>টিকার নাম (কোন টিকা দেওয়া হয়েছে)</label><input id="fu_vacname"></div>
+  <label>কৃমিনাশক দেওয়া হয়েছে কি না</label>${ynSel("fu_dew","fu_dewb")}
+  <div id="fu_dewb" style="display:none">${numIn("fu_dewdays","কত দিন আগে দেওয়া হয়েছে")}</div>
+  <label>চিকিৎসা: কোনো রোগ হয়েছে কি না</label>${ynSel("fu_sick","fu_sickb")}
+  <div id="fu_sickb" style="display:none"><label>রোগের নাম</label><input id="fu_dis"><label>রোগের বিবরণ</label><textarea id="fu_disnote" rows="2"></textarea></div>
+  ${numIn("fu_milk","দুধ উৎপাদন (প্রতিদিন কত লিটার)")}`}
+const fertRow=()=>`<div class="row fr" style="margin-bottom:6px"><input class="fn" list="fertdl" placeholder="সারের নাম"><input class="fq" placeholder="পরিমাণ (যেমন ২০ কেজি)"><button class="sm red" style="flex:0" onclick="this.parentNode.remove()">✕</button></div>`;
+function fuAddFert(){const c=$("fu_ferts");if(c&&c.insertAdjacentHTML)c.insertAdjacentHTML("beforeend",fertRow())}
+function cropForm(){return `<label>ফসলের নাম</label>${selAdd("fu_crop",listOf("crops"))}
+  <label>মৌসুম</label>${selAdd("fu_season",listOf("seasons"))}
+  <div class="row"><div><label>জমির পরিমাণ</label><input id="fu_land" type="number" min="0" step="any" inputmode="decimal"></div><div><label>একক</label><select id="fu_unit"><option value="শতাংশ">শতাংশ</option><option value="বিঘা">বিঘা</option></select></div></div>
+  <label>জমির মালিকানা</label><select id="fu_own">${optList(["নিজস্ব","লিজ"])}</select>
+  <label>বীজের জাত (কোন জাতের বীজ)</label><input id="fu_var">
+  <div class="row">${numIn("fu_seedkg","বীজের পরিমাণ (কেজি)")}<div><label>বীজের উৎস</label><select id="fu_seedsrc">${optList(["নিজস্ব","ক্রয়"])}</select></div></div>
+  <div class="row"><div><label>বপনের তারিখ</label><input id="fu_sow" type="date"></div><div><label>রোপণের তারিখ (প্রযোজ্য ক্ষেত্রে)</label><input id="fu_tp" type="date"></div></div>
+  <label>সার ব্যবহার (কোন সার কতটুকু)</label><datalist id="fertdl">${listOf("ferts").map(x=>`<option value="${esc(x)}">`).join("")}</datalist>
+  <div id="fu_ferts">${fertRow()}</div><button class="sm sec" type="button" onclick="fuAddFert()">➕ সার যোগ করুন</button>
+  <label>কীটনাশক কী ব্যবহার করেছেন</label><input id="fu_pest">
+  ${numIn("fu_irr","সেচ (কয়বার সেচ দিয়েছেন)")}
+  <label>ফসলের অবস্থা</label><select id="fu_cond">${optList(["ভালো","মাঝারি","খারাপ"])}</select>
+  <label>ফসলের রোগ (রোগের নাম)</label><input id="fu_cdis">
+  <label>পোকামাকড় আক্রমণের বিবরণ</label><textarea id="fu_cnote" rows="2"></textarea>`}
+function fuOpen(k,bid,kind){
+  FUCTX={k,bid,kind};
+  let m=$("fum");if(!m){m=document.createElement("div");m.id="fum";m.className="fum";document.body.appendChild(m)}
+  const b=D.bens.find(x=>x.id===bid)||{name:""};
+  m.innerHTML=`<div class="fup"><h3>${esc(b.name)} — ${tr(kind==="livestock"?"পশুপালন সংক্রান্ত তথ্য":"কৃষি ফসল সংক্রান্ত তথ্য")}</h3>${kind==="livestock"?livestockForm():cropForm()}<br><button onclick="fuSave()">যোগ করুন</button> <button class="sec" onclick="fuClose()">বন্ধ</button></div>`;
+  m.style.display="block";
+}
+function fuClose(){const m=$("fum");if(m){m.style.display="none";m.innerHTML=""}}
+function fuSave(){
+  const {k,bid,kind}=FUCTX||{};if(!k)return;
+  const v=id=>{const e=$(id);return e&&e.value!=null?String(e.value).trim():""};
+  const sel=id=>{const x=v(id);return x==="__new"?v(id+"_n"):x};
+  let e;
+  if(kind==="livestock"){
+    const an=sel("fu_animal");if(!an)return alert("পশুর ধরন সিলেক্ট করুন");
+    e={kind,animal:an,total:v("fu_total"),male:v("fu_male"),female:v("fu_female"),young:v("fu_young"),vaccinated:v("fu_vac"),vaccine:v("fu_vacname"),deworm:v("fu_dew"),dewormDays:v("fu_dewdays"),sick:v("fu_sick"),disease:v("fu_dis"),diseaseNote:v("fu_disnote"),milk:v("fu_milk")};
+    addListName("animals",an);
+  }else{
+    const cr=sel("fu_crop");if(!cr)return alert("ফসলের নাম সিলেক্ট করুন");
+    const se=sel("fu_season");
+    const ferts=[...document.querySelectorAll("#fu_ferts .fr")].map(r=>({name:r.querySelector(".fn").value.trim(),qty:r.querySelector(".fq").value.trim()})).filter(x=>x.name);
+    e={kind,crop:cr,season:se,landQty:v("fu_land"),landUnit:v("fu_unit"),ownership:v("fu_own"),seedVariety:v("fu_var"),seedKg:v("fu_seedkg"),seedSource:v("fu_seedsrc"),sowDate:v("fu_sow"),transplantDate:v("fu_tp"),ferts,pesticide:v("fu_pest"),irrigation:v("fu_irr"),condition:v("fu_cond"),disease:v("fu_cdis"),pestNote:v("fu_cnote")};
+    addListName("crops",cr);if(se)addListName("seasons",se);ferts.forEach(f=>addListName("ferts",f.name));
+  }
+  (FU[k+"|"+bid]=FU[k+"|"+bid]||[]).push(e);
+  fuClose();fuPanel(k);
+}
+/* ---------- Follow-up tab ---------- */
+const yn=v=>v==="y"?"হ্যাঁ":v==="n"?"না":"";
+const benOf=id=>D.bens.find(b=>b.id===id)||null;
+function fuVisible(r){
+  if(!me)return false;
+  if(me.role==="admin"||r.by===me.uid)return true;
+  const b=benOf(r.benId);if(b&&!okBen(b))return false;
+  const mv=D.moves.find(m=>m.id===r.moveId);
+  return mv?moveInScope(mv):false;
+}
+function fuRows(){
+  return D.followups.filter(fuVisible).filter(r=>(!FF.from||r.date>=FF.from)&&(!FF.to||r.date<=FF.to)&&(!FF.pl||r.place===FF.pl)&&(!FF.gr||r.group===FF.gr)&&(!FF.b||r.benId===FF.b)&&(!FF.k||r.kind===FF.k)).sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+}
+const BASEH=["তারিখ","বেনিফিশিয়ারি","পিতার নাম","মোবাইল","স্থান","গ্রুপ"];
+const LS_H=BASEH.concat(["পশুর ধরন","মোট সংখ্যা","পুরুষ","স্ত্রী","বাচ্চা","টিকা","টিকার নাম","কৃমিনাশক","কত দিন আগে","রোগ হয়েছে","রোগের নাম","রোগের বিবরণ","দুধ (লিটার/দিন)","স্টাফ"]);
+const CR_H=BASEH.concat(["ফসল","মৌসুম","জমির পরিমাণ","মালিকানা","বীজের জাত","বীজ (কেজি)","বীজের উৎস","বপনের তারিখ","রোপণের তারিখ","সার","কীটনাশক","সেচ (বার)","ফসলের অবস্থা","ফসলের রোগ","পোকামাকড়ের বিবরণ","স্টাফ"]);
+function baseCells(r){const b=benOf(r.benId)||{};return [r.date||"",b.name||"-",b.father||"",b.mobile||"",r.place||"",r.group||""]}
+const lsCells=r=>baseCells(r).concat([r.animal,r.total,r.male,r.female,r.young,yn(r.vaccinated),r.vaccinated==="y"?r.vaccine:"",yn(r.deworm),r.deworm==="y"?r.dewormDays:"",yn(r.sick),r.sick==="y"?r.disease:"",r.sick==="y"?r.diseaseNote:"",r.milk,sName(r.staffId)]);
+const crCells=r=>baseCells(r).concat([r.crop,r.season,[r.landQty,r.landUnit].filter(Boolean).join(" "),r.ownership,r.seedVariety,r.seedKg,r.seedSource,r.sowDate,r.transplantDate,toArr(r.ferts).map(f=>f.name+(f.qty?": "+f.qty:"")).join("; "),r.pesticide,r.irrigation,r.condition,r.disease,r.pestNote,sName(r.staffId)]);
+function fuTable(H,rows,cells){
+  return `<div class="scroll"><table><tr>${H.map(h=>`<th>${tr(h)}</th>`).join("")}<th class="noprint"></th></tr>${rows.map(r=>`<tr>${cells(r).map(c=>`<td>${esc(tr(c))}</td>`).join("")}<td class="noprint">${isMgr()?`<button class="sm red" onclick="delFu('${r.id}')">মুছুন</button>`:""}</td></tr>`).join("")||`<tr><td colspan="${H.length+1}" class="muted">কোনো তথ্য নেই</td></tr>`}</table></div>`;
+}
+function fuView(){
+  const rows=fuRows(),ls=rows.filter(r=>r.kind==="livestock"),cr=rows.filter(r=>r.kind==="crop");
+  $("c").innerHTML=`<div class="card noprint"><div class="row">
+  <div><label>থেকে</label><input type="date" id="gf" value="${FF.from||""}" onchange="fuF()"></div>
+  <div><label>পর্যন্ত</label><input type="date" id="gt" value="${FF.to||""}" onchange="fuF()"></div>
+  <div><label>স্থান</label><select id="gp" onchange="fuF()">${opts(optsAllowed("chars",D.chars),FF.pl,"সব")}</select></div>
+  <div><label>গ্রুপ</label><select id="gg" onchange="fuF()">${opts(visList("groups"),FF.gr,"সব")}</select></div>
+  <div><label>বেনিফিশিয়ারি</label><select id="gb2" onchange="fuF()"><option value="">সব</option>${benFilter("","").map(b=>`<option value="${b.id}" ${FF.b===b.id?"selected":""}>${esc(b.name)}</option>`).join("")}</select></div>
+  <div><label>তথ্যের ধরন</label><select id="gk" onchange="fuF()"><option value="">সব</option><option value="livestock" ${FF.k==="livestock"?"selected":""}>পশুপালন সংক্রান্ত তথ্য</option><option value="crop" ${FF.k==="crop"?"selected":""}>কৃষি ফসল সংক্রান্ত তথ্য</option></select></div></div><br>
+  <button class="sec" onclick="FF={};render()">রিসেট</button> <button class="sec" onclick="fuCsv('ben')">⬇ বেনিফিশিয়ারি তালিকা (CSV)</button> <button class="sec" onclick="fuCsv('ls')">⬇ পশুপালন (CSV)</button> <button class="sec" onclick="fuCsv('cr')">⬇ ফসল (CSV)</button> <button class="sec" onclick="window.print()">⬇ PDF</button>
+  <div class="muted">PDF: প্রিন্ট উইন্ডোতে "Save as PDF" সিলেক্ট করুন</div></div>
+  <div class="card"><h3>ফলোআপ তথ্য</h3><div class="stats"><div><b>${rows.length}</b>মোট</div><div><b>${ls.length}</b>পশুপালন</div><div><b>${cr.length}</b>ফসল</div></div></div>
+  ${FF.k!=="crop"?`<div class="card"><h3>🐄 ${tr("পশুপালন সংক্রান্ত তথ্য")}</h3>${fuTable(LS_H,ls,lsCells)}</div>`:""}
+  ${FF.k!=="livestock"?`<div class="card"><h3>🌾 ${tr("কৃষি ফসল সংক্রান্ত তথ্য")}</h3>${fuTable(CR_H,cr,crCells)}</div>`:""}`;
+}
+function fuF(){FF={from:$("gf").value,to:$("gt").value,pl:$("gp").value,gr:$("gg").value,b:$("gb2").value,k:$("gk").value};render()}
+function delFu(id){if(confirm("মুছবেন?")){D.followups=D.followups.filter(r=>r.id!==id);delFuDb(id);fuView()}}
+function fuCsv(t){
+  const q=v=>'"'+String(v==null?"":v).replace(/"/g,'""')+'"';
+  let H,rows;
+  if(t==="ben"){
+    H=["নাম","পিতার নাম","মোবাইল","স্থান","গ্রুপ","ইনপুট সাপোর্ট","ফলোআপ সংখ্যা"];
+    rows=benFilter(FF.pl||"",FF.gr||"").map(b=>[b.name,b.father||"",b.mobile||"",benChar(b),b.group,[...new Set(D.inputs.filter(i=>i.benId===b.id).map(i=>i.type))].join(", "),D.followups.filter(r=>r.benId===b.id&&fuVisible(r)).length]);
+  }else{
+    const rr=fuRows().filter(r=>r.kind===(t==="ls"?"livestock":"crop"));
+    H=t==="ls"?LS_H:CR_H;rows=rr.map(t==="ls"?lsCells:crCells);
+  }
+  const all=[H].concat(rows).map(r=>r.map(c=>tr(c)));
+  dl(new Blob(["\ufeff"+all.map(r=>r.map(q).join(",")).join("\n")],{type:"text/csv;charset=utf-8"}),(t==="ben"?"beneficiaries":t==="ls"?"livestock":"crops")+".csv");
+}
 const KINDS=[["","সাধারণ কাজ"],["ben","বেনিফিশিয়ারি ভিজিট (বেনিফিশিয়ারি বাছাই)"],["follow","ফলোআপ (ইনপুট পাওয়া বেনিফিশিয়ারি বাছাই)"],["hub","SED হাব ভিজিট (হাব বাছাই)"]];
 const kindTxt=k=>(KINDS.find(x=>x[0]===(k||""))||KINDS[0])[1];
 function actsAdm(){
@@ -707,7 +865,7 @@ function settings(){
   <div class="card"><h3>ব্যাকআপ</h3><button class="sec" onclick="backup()">ডাটা ডাউনলোড (JSON)</button> <button class="sec" onclick="$('rf').click()">ডাটা রিস্টোর</button><input type="file" id="rf" class="hide" accept=".json" onchange="restore(this)"></div>`;
 }
 function backup(){dl(new Blob([JSON.stringify(D)],{type:"application/json"}),"backup.json")}
-function restore(i){const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);delete o.accounts;if(!o.masters&&(o.chars||o.groups||o.haps))o.masters=legacyToMasters(o);D=Object.assign(D,o);rebuildMasters();save();if(useFB){D.masters.forEach(m=>fsSave("masters",m));D.moves.forEach(saveMove);D.bens.forEach(saveBen);D.inputs.forEach(saveInp);D.people.forEach(savePerson)}alert("রিস্টোর হয়েছে");render()}catch(e){alert("ফাইল ঠিক নয়")}};r.readAsText(i.files[0])}
+function restore(i){const r=new FileReader();r.onload=()=>{try{const o=JSON.parse(r.result);delete o.accounts;if(!o.masters&&(o.chars||o.groups||o.haps))o.masters=legacyToMasters(o);D=Object.assign(D,o);rebuildMasters();save();if(useFB){D.masters.forEach(m=>fsSave("masters",m));D.moves.forEach(saveMove);D.bens.forEach(saveBen);D.inputs.forEach(saveInp);D.followups.forEach(saveFu);D.people.forEach(savePerson)}alert("রিস্টোর হয়েছে");render()}catch(e){alert("ফাইল ঠিক নয়")}};r.readAsText(i.files[0])}
 function dl(b,n){const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=n;a.click()}
 
 /* ---------- Beneficiary ---------- */
@@ -715,7 +873,7 @@ const benChar=b=>b.char||D.groupChar[b.group]||"";
 const cOpts=ph=>`<option value="">${ph}</option>`+optsAllowed("chars",D.chars).map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("");
 const gOpts=(cn,ph)=>`<option value="">${ph}</option>`+D.groups.filter(g=>{const m=D.groupChar[g];if(cn)return !m||m===cn;const l=allow("chars");return !l||!m||l.includes(m)}).map(g=>`<option value="${esc(g)}">${esc(g)}${D.groupChar[g]&&!cn?" ("+tr("স্থান")+": "+esc(tr(D.groupChar[g]))+")":""}</option>`).join("");
 const benFor=(c,gi)=>gi==="x"?[]:D.bens.filter(b=>b.group===D.groups[gi]&&(c==="x"||!benChar(b)||benChar(b)===D.chars[c])&&okBen(b));
-const chkId=(n,items,on,hint)=>items.length?`<div class="ck">${items.map(([id,t])=>`<label><input type="checkbox" name="${n}" value="${id}" ${on.includes(id)?"checked":""}>${esc(t)}</label>`).join("")}</div>`:`<span class="muted">${hint}</span>`;
+const chkId=(n,items,on,hint,oc)=>items.length?`<div class="ck">${items.map(([id,t])=>`<label><input type="checkbox" name="${n}" value="${id}" ${on.includes(id)?"checked":""} ${oc||""}>${esc(t)}</label>`).join("")}</div>`:`<span class="muted">${hint}</span>`;
 const bn=ids=>toArr(ids).map(id=>(D.bens.find(b=>b.id===id)||{}).name).filter(Boolean).join(", ");
 const benTxt=m=>[bn(m.bens)&&tr("ভিজিট")+": "+bn(m.bens),bn(m.fol)&&tr("ফলোআপ")+": "+bn(m.fol)].filter(Boolean).join(" | ");
 const benFilter=(cf,gf)=>D.bens.filter(b=>(!cf||benChar(b)===cf)&&(!gf||b.group===gf)&&okBen(b)).sort((a,b)=>a.group.localeCompare(b.group)||a.name.localeCompare(b.name));
@@ -804,7 +962,7 @@ function csv(){
   const rows=[["তারিখ","স্টাফ","এরিয়া (প্রজেক্ট)","কাজ","গ্রুপ","SED হাব","স্থান","বেনিফিশিয়ারি","স্ট্যাটাস","পরিকল্পনা","সম্পন্ন নোট"]].concat(filtered().map(m=>[m.date,sName(m.staffId),apTxt(m),j(m.act),j(m.group),j(m.hap),j(m.char),benTxt(m),m.status,m.plan,m.note])).map(r=>r.map(c=>tr(c)));
   dl(new Blob(["\ufeff"+rows.map(r=>r.map(q).join(",")).join("\n")],{type:"text/csv;charset=utf-8"}),"movement-report.csv");
 }
-function clearData(){D.accounts=[];D.people=[];D.moves=[];D.bens=[];D.inputs=[];D.masters=[];rebuildMasters()}
+function clearData(){D.accounts=[];D.people=[];D.moves=[];D.bens=[];D.inputs=[];D.followups=[];D.masters=[];rebuildMasters()}
 function stopData(){UNSUBS.forEach(f=>{try{f()}catch(e){}});UNSUBS=[];RDYN={};DATA_READY=false}
 function syncMe(){
   const u=AUTHU;
@@ -828,7 +986,7 @@ function afterData(){
   if(was!==now||(!me&&LOGIN_NOTE))render();else refresh();
 }
 function listen(key,ref,fn){
-  const done=()=>{RDYN[key]=1;DATA_READY=Object.keys(RDYN).length>=7;chkReady();afterData()};
+  const done=()=>{RDYN[key]=1;DATA_READY=Object.keys(RDYN).length>=8;chkReady();afterData()};
   UNSUBS.push(ref.onSnapshot(x=>{fn(x);done()},err=>{console.warn(key,err.code);done()}));
 }
 function seedActs(){
@@ -837,10 +995,23 @@ function seedActs(){
   DEFAULT_ACTS.map(([n,k])=>({id:uid(),type:"act",name:n,kind:k,char:"",createdBy:"admin",createdAt:t++})).forEach(m=>{D.masters.push(m);fsSave("masters",m)});
   rebuildMasters();
 }
+function seedKey(k){
+  if(D.masters.some(m=>m.type===TYPE[k]))return;
+  let t=Date.now();
+  DEFAULT_LISTS[k].map(n=>({id:uid(),type:TYPE[k],name:n,char:"",createdBy:me&&me.uid?me.uid:"admin",createdAt:t++})).forEach(m=>{D.masters.push(m);fsSave("masters",m)});
+  rebuildMasters();
+}
+function seedLists(){["animals","crops","seasons","ferts"].forEach(seedKey)}
+function addListName(k,name){
+  name=(name||"").trim();if(!name)return;
+  seedKey(k);if(D[k].includes(name))return;
+  const m={id:uid(),type:TYPE[k],name,char:"",createdBy:me.uid,createdAt:Date.now()};
+  D.masters.push(m);rebuildMasters();fsSave("masters",m);
+}
 let SEEDED=false;
 function maybeSeed(){
   if(SEEDED||!useFB||!me||me.role!=="admin"||!RDYN.ms||D._msFromCache)return;
-  SEEDED=true;seedActs();
+  SEEDED=true;seedActs();seedLists();
 }
 let MIGRATED=false;
 function maybeMigrate(){
@@ -862,6 +1033,7 @@ function startData(){
   listen("mv",db.collection("moves_v2"),q=>{D.moves=arr(q)});
   listen("bn",db.collection("bens_v2"),q=>{D.bens=arr(q)});
   listen("ip",db.collection("inputs_v2"),q=>{D.inputs=arr(q)});
+  listen("fu",db.collection("followups_v2"),q=>{D.followups=arr(q)});
 }
 if(useFB){
   auth.onAuthStateChanged(u=>{
@@ -888,7 +1060,7 @@ trTree(document.body);
     if(v>=100){clearInterval(iv);setTimeout(()=>{sp.style.opacity=0;setTimeout(()=>sp.remove(),600)},250)}
   },50);
 })();
-if(!useFB){if(!D.masters.some(m=>m.type!=="act"))D.masters=D.masters.concat(legacyToMasters(D));if(!D.masters.some(m=>m.type==="act"))seedActs();rebuildMasters()}
+if(!useFB){if(!D.masters.some(m=>m.type!=="act"))D.masters=D.masters.concat(legacyToMasters(D));if(!D.masters.some(m=>m.type==="act"))seedActs();seedLists();rebuildMasters()}
 if("serviceWorker" in navigator&&location.protocol==="https:"){window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}
 window.addEventListener("online",setSync);window.addEventListener("offline",setSync);
 render();

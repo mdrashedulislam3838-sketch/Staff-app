@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#2a3f94">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -239,7 +241,7 @@ const EN={
 "AWD পাইপ সম্পর্কে জানেন কি না":"Do you know about the AWD pipe?","AWD মেথড মানেন কি না":"Do you follow the AWD method?",
 "বছরে কৃমিনাশক (বার)":"Dewormer per year","দুধ উৎপাদন":"Milk production","দুধ দেওয়া গাভি":"Cows giving milk","সার (কিস্তি)":"Fertilizer (installments)","ফসলের রোগ হয়েছে":"Crop disease","রোগে ব্যবস্থা":"Action on disease","পোকা আক্রমণ":"Insect attack","পোকার নাম":"Insect name","পোকায় ব্যবস্থা":"Action on insects","AWD পাইপ জানেন":"Knows AWD pipe","AWD মেথড মানেন":"Follows AWD method",
 "দুধ":"Milk","দুধ বদলান":"Toggle milk","দুধের তথ্য প্রযোজ্য":"Milk information applicable","সেভ":"Save",
-"কল":"Call","অ্যাকটিভিটি":"Activities","অ্যাকটিভিটি সম্পাদনা":"Edit Activity","অ্যাকটিভিটি যোগ করুন":"Add Activity","বিশেষ সুবিধা":"Special feature","সাধারণ কাজ":"General activity",
+"কল":"Call","পূর্ণ স্ক্রিন":"Full screen","অ্যাকটিভিটি":"Activities","অ্যাকটিভিটি সম্পাদনা":"Edit Activity","অ্যাকটিভিটি যোগ করুন":"Add Activity","বিশেষ সুবিধা":"Special feature","সাধারণ কাজ":"General activity",
 "বেনিফিশিয়ারি ভিজিট (বেনিফিশিয়ারি বাছাই)":"Beneficiary visit (select beneficiaries)","ফলোআপ (ইনপুট পাওয়া বেনিফিশিয়ারি বাছাই)":"Follow-up (select beneficiaries who got inputs)","SED হাব ভিজিট (হাব বাছাই)":"SED hub visit (select hub)",
 "এটা বিশেষ অ্যাকটিভিটি। মুছলে ঐ সুবিধা বন্ধ হবে। মুছবেন?":"This is a special activity. Deleting it will turn off that feature. Delete?","ডিফল্ট অ্যাকটিভিটি চালু করুন":"Enable default activities",
 "এরিয়া, প্রজেক্ট ও অ্যাকটিভিটি":"Areas, Projects & Activities","কাজের এলাকা, প্রজেক্ট ও অ্যাকটিভিটি":"Work areas, projects and activities",
@@ -418,7 +420,7 @@ function doDemo(){
   const v=$("dm").value;
   if(v==="admin")me={role:"admin",uid:"demo",id:"demo",name:"মেইন এডমিন",email:ADMIN_EMAIL};
   else{const x=D.accounts.find(y=>y.id===v);me={role:x.role==="sub"?"sub":"user",uid:x.id,id:x.id,name:x.name,email:x.email}}
-  tab="";render();
+  tab="home";histInit();render();
 }
 
 /* ---------- Staff ---------- */
@@ -472,9 +474,36 @@ const MENU=()=>me.role==="admin"?[
  {t:"স্থান ও গ্রুপ",s:"স্থান ও গ্রুপের নাম যোগ",c:"blue",i:"🏝",k:["chars","groups"]}
 ];
 const ring=()=>`<div class="ring">${[0,1,2,3,4,5,6,7].map(i=>`<span style="--i:${i}">F</span>`).join("")}</div>`;
-const go=k=>{tab=k;EDITING=null;EDITP=null;EDITA=null;FE={mode:"in"};render()};
+const SCR={};
+let FIRSTLOAD=true,FS_AUTO=false;
+const hashTab=()=>{try{return decodeURIComponent((location.hash||"").replace(/^#\/?/,""))}catch(e){return ""}};
+const validTab=t=>!!t&&!!me&&(t==="home"||MENU().some(g=>g.k.includes(t)));
+function resetSub(){EDITING=null;EDITP=null;EDITA=null;FE={mode:"in"}}
+function startTab(){const t=FIRSTLOAD?hashTab():"";FIRSTLOAD=false;return validTab(t)?t:"home"}
+function histInit(){try{if(!(history.state&&history.state.t===tab))history.replaceState({t:tab||"home",d:0},"","#"+(tab||"home"))}catch(e){}}
+function histClear(){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}
+function restoreScroll(t){const y=SCR[t]||0;setTimeout(()=>window.scrollTo(0,y),30);setTimeout(()=>window.scrollTo(0,y),400)}
+function navTo(k,replace){
+  if(!me)return;
+  SCR[tab||"home"]=window.scrollY||0;
+  const d=((history.state&&history.state.d)||0)+(replace?0:1);
+  try{history[replace?"replaceState":"pushState"]({t:k,d},"","#"+k)}catch(e){}
+  tab=k;resetSub();render();window.scrollTo(0,0);
+}
+const go=k=>navTo(k);
+function goBack(){if(((history.state&&history.state.d)||0)>0)history.back();else navTo("home")}
+window.addEventListener("popstate",e=>{
+  if(!me)return;
+  const t=(e.state&&e.state.t)||hashTab()||"home";
+  tab=validTab(t)?t:"home";resetSub();render();restoreScroll(tab);
+});
+window.addEventListener("pagehide",()=>{try{sessionStorage.setItem("smScr",JSON.stringify({t:tab,y:window.scrollY||0}))}catch(e){}});
+const isStandalone=()=>{try{return matchMedia("(display-mode: standalone)").matches||matchMedia("(display-mode: fullscreen)").matches||navigator.standalone===true}catch(e){return false}};
+function enterFs(){try{const el=document.documentElement;if(isStandalone()||document.fullscreenElement||!el.requestFullscreen)return;const p=el.requestFullscreen({navigationUI:"hide"});if(p&&p.catch)p.catch(()=>{})}catch(e){}}
+function toggleFs(){try{if(document.fullscreenElement)document.exitFullscreen();else enterFs()}catch(e){}}
+document.addEventListener("click",()=>{if(!FS_AUTO&&me&&me.role!=="admin"){FS_AUTO=true;enterFs()}},true);
 const LO='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>';
-const logout=()=>{EDITING=null;EDITP=null;EDITA=null;if(useFB){auth.signOut()}else{me=null;tab="";render()}};
+const logout=()=>{EDITING=null;EDITP=null;EDITA=null;FS_AUTO=false;if(useFB){auth.signOut()}else{me=null;tab="";histClear();render()}};
 const ascii=t=>String(t||"").replace(/[০-৯]/g,d=>"০১২৩৪৫৬৭৮৯".indexOf(d));
 const callBtn=b=>{const n=ascii(b.mobile).replace(/[^\d+]/g,"");return n?`<a class="call" href="tel:${n}">📞 ${tr("কল")}</a>`:""};
 const syncTxt=()=>useFB?(navigator.onLine?"☁️✓ "+tr("আপ টু ডেট"):"📴 "+tr("অফলাইন (নেট এলে জমা হবে)")):"💾 "+tr("লোকাল ডাটা");
@@ -487,10 +516,10 @@ function topBar(){
     const nm=me.role==="admin"?"এডমিন":me.name,ini=me.role==="admin"?"এড":nm.trim().split(/\s+/).map(w=>[...w][0]).slice(0,2).join("");
     const tm=D.moves.filter(m=>m.date===today()&&moveInScope(m)),pl=tm.filter(m=>m.status==="পরিকল্পিত").length;
     let dt="";try{dt=new Date().toLocaleDateString(LANG==="en"?"en-GB":"bn-BD",{day:"numeric",month:"long",year:"numeric"})}catch(e){dt=today()}
-    h=`<div class="hero">${ring()}<div class="ht"><span class="chip ok" id="sync">${syncTxt()}</span><div class="rt">${langBtn()}<button class="ico" onclick="logout()" aria-label="লগআউট">${LO}</button></div></div>
+    h=`<div class="hero">${ring()}<div class="ht"><span class="chip ok" id="sync">${syncTxt()}</span><div class="rt">${langBtn()}${me.role!=="admin"&&!isStandalone()?`<button class="ico" onclick="toggleFs()" aria-label="পূর্ণ স্ক্রিন">⛶</button>`:""}<button class="ico" onclick="logout()" aria-label="লগআউট">${LO}</button></div></div>
     <div class="hm"><div class="av">${esc(ini)}</div><div><small>${greet()}</small><h2>${esc(nm)}</h2><div class="chips"><span class="chip">${me.role==="admin"?"🛡 "+tr("মেইন এডমিন"):me.role==="sub"?"🛡 "+tr("সাব এডমিন"):"👤 "+tr("ইউজার")}</span><span class="chip">📅 ${esc(dt)}</span></div></div></div>
     <div class="pc"><div style="font-size:26px">📊</div><div><small>আজকের মুভমেন্ট</small><b>${tr("মোট")} ${tm.length} · ${tr("পরিকল্পিত")} ${pl} · ${tr("বাস্তবায়িত")} ${tm.length-pl}</b></div></div></div>`;
-  }else h=`<div class="hero sm">${ring()}<div class="ht"><button class="ico" onclick="go('home')" aria-label="হোম">←</button><b class="pt">${(TL[tab]||["",""]).join(" ")}</b><div class="rt">${langBtn()}<button class="ico" onclick="logout()" aria-label="লগআউট">${LO}</button></div></div></div>`;
+  }else h=`<div class="hero sm">${ring()}<div class="ht"><button class="ico" onclick="goBack()" aria-label="হোম">←</button><b class="pt">${(TL[tab]||["",""]).join(" ")}</b><div class="rt">${langBtn()}<button class="ico" onclick="logout()" aria-label="লগআউট">${LO}</button></div></div></div>`;
   $("top").innerHTML=h;
 }
 function homeView(){
@@ -545,7 +574,7 @@ function addPlan(){
       const rec={id:uid(),staffId:$("ps").value,by:me.uid,date:$("pd").value,ap:ap,act:a,group:gi==="x"?[]:[D.groups[gi]],hap:hasKind(a,"hub")?pick("h_"+k):[],bens:hasKind(a,"ben")?pick("b_"+k):[],char:cn?[cn]:[],plan:$("pn").value,status:"পরিকল্পিত",note:""};out.push(rec);
     }
   }
-  D.moves.push(...out);out.forEach(saveMove);tab=isMgr()?"report":"my";render();alert("মুভমেন্ট সেভ হয়েছে");
+  D.moves.push(...out);out.forEach(saveMove);navTo(isMgr()?"report":"my");alert("মুভমেন্ট সেভ হয়েছে");
 }
 const chk2=(n,arr,on,oc)=>arr.length?`<div class="ck">${arr.map(x=>`<label><input type="checkbox" name="${n}" value="${esc(x)}" ${on.includes(x)?"checked":""} ${oc||""}>${esc(x)}</label>`).join("")}</div>`:'<span class="muted">এডমিন এখনো যোগ করেনি</span>';
 let GS={},GG={};
@@ -1004,7 +1033,7 @@ function syncMe(){
   const u=AUTHU;
   if(!u){if(me){me=null;tab=""}return}
   const em=(u.email||"").toLowerCase();
-  if(em===ADMIN_EMAIL){if(!me||me.role!=="admin"||me.uid!==u.uid){me={role:"admin",uid:u.uid,id:u.uid,email:em,name:"মেইন এডমিন"};tab=""}return}
+  if(em===ADMIN_EMAIL){if(!me||me.role!=="admin"||me.uid!==u.uid){me={role:"admin",uid:u.uid,id:u.uid,email:em,name:"মেইন এডমিন"};tab=startTab()}return}
   if(!RDYN.acc)return;
   const a=D.accounts.find(x=>x.id===u.uid);
   if(!a){
@@ -1013,13 +1042,21 @@ function syncMe(){
     auth.signOut();return;
   }
   const role=a.role==="sub"?"sub":"user";
-  if(!me||me.uid!==u.uid||me.role!==role){me={role,uid:u.uid,id:u.uid,email:em,name:a.name};tab=""}else me.name=a.name;
+  if(!me||me.uid!==u.uid||me.role!==role){me={role,uid:u.uid,id:u.uid,email:em,name:a.name};tab=startTab()}else me.name=a.name;
 }
 function afterData(){
-  const was=me?me.uid+"|"+me.role:"";
+  const was=me?me.uid+"|"+me.role:"",first=FIRSTLOAD;
   syncMe();maybeMigrate();maybeSeed();
   const now=me?me.uid+"|"+me.role:"";
-  if(was!==now||(!me&&LOGIN_NOTE))render();else refresh();
+  if(was!==now||(!me&&LOGIN_NOTE)){
+    FS_AUTO=false;
+    if(me){
+      histInit();
+      if(first){try{const sv=JSON.parse(sessionStorage.getItem("smScr")||"null");if(sv&&sv.t===tab)SCR[tab]=sv.y}catch(e){}}
+    }else if(was)histClear();
+    render();
+    if(me&&first&&SCR[tab])restoreScroll(tab);
+  }else refresh();
 }
 function listen(key,ref,fn){
   const done=()=>{RDYN[key]=1;DATA_READY=Object.keys(RDYN).length>=8;chkReady();afterData()};
@@ -1076,6 +1113,7 @@ if(useFB){
     AUTH_READY=true;
     const was=AUTHU&&AUTHU.uid;
     AUTHU=(u&&u.emailVerified)?u:null;
+    if(!AUTHU)FIRSTLOAD=false;
     if(AUTHU){if(was!==AUTHU.uid)startData()}
     else{stopData();clearData()}
     chkReady();afterData();
